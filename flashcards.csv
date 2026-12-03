@@ -1,0 +1,9 @@
+﻿Front,Back,Chapter,Category,Difficulty
+What is a Microcontroller Timer?,An internal hardware register/counter that increments at a fixed clock frequency to measure time intervals or generate delays.,Chapter 4: Microcontroller Timing & System Reliability,Timers,Easy
+Timer vs Counter Mode,Timer mode increments counter using internal system clock pulses. Counter mode increments using external pulses applied to an input pin.,Chapter 4: Microcontroller Timing & System Reliability,Timers,Medium
+PIC16F877A Internal Timers,"Timer0 (8-bit), Timer1 (16-bit), and Timer2 (8-bit with postscaler).",Chapter 4: Microcontroller Timing & System Reliability,Timers,Medium
+What is a Prescaler?,"A hardware divider circuit that reduces the clock frequency feeding a timer, extending the maximum measurable time interval.",Chapter 4: Microcontroller Timing & System Reliability,Hardware,Medium
+What is a Watchdog Timer (WDT)?,An independent internal timer that automatically resets the MCU if firmware hangs or enters an infinite loop.,Chapter 4: Microcontroller Timing & System Reliability,Reliability,Hard
+What is MCLR (Master Clear)?,The external active-low reset pin used to reset the PIC microcontroller to its initial power-on state.,Chapter 4: Microcontroller Timing & System Reliability,Hardware,Easy
+Power-on Timer (PWRT) & OST,PWRT provides a 72ms delay at startup for power stability. OST waits 1024 crystal oscillator cycles until clock signals stabilize.,Chapter 4: Microcontroller Timing & System Reliability,Reliability,Hard
+What triggers TMR0IF?,Timer0 Overflow Interrupt Flag is set when Timer0 counts past FFh (255) and rolls over to 00h.,Chapter 4: Microcontroller Timing & System Reliability,Registers,Medium
